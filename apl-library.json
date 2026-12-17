@@ -1,0 +1,20 @@
+{
+  "name": "pytest_regtest",
+  "package": "pytest-regtest",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_regtest للغة APL",
+  "description": "مكتبة pytest_regtest للغة APL. كلمات عربية للغة APL تلف حزمة pytest_regtest.",
+  "entry": "pytest_regtest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-regtest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_regtest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_regtest"
+}
